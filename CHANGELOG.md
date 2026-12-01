@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.1.1](https://github.com/certible/seb-node/compare/v3.1.0...v3.1.1) (2026-12-01)
+
+
+### Bug Fixes
+
+* **ci:** pass only the backup secrets ([#51](https://github.com/certible/seb-node/issues/51)) ([646422f](https://github.com/certible/seb-node/commit/646422f9f3c54d883fbc6d4a6ef625fd8cffe000))
+
 ## [3.1.0](https://github.com/certible/seb-node/compare/v3.0.0...v3.1.0) (2026-10-19)
 
 
